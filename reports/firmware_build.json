@@ -7,6 +7,11 @@
   "global_ram_bytes": 42244,
   "ram_remaining_bytes": 285436,
   "binary_sha256": "aa1f4411dca1005ff967e1b5f5e19687ee1cc771e9bdacdbec3d867e9041eced",
+  "report_pdf": {
+    "file": "reports/team24_project_report_v2.pdf",
+    "sha256": "4655C0F14E65F3872C1C10DD166296ED524782745881BD357A7B395EC3E910D9",
+    "pages": 8
+  },
   "esp_nn_simd_linked": true,
   "hardware_tested": true,
   "hardware_validation": {

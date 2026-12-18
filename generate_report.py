@@ -407,6 +407,7 @@ def main():
     run_text = ", ".join(run_names) if run_names else "full board run files pending"
     valid_text = f'{valid_board_runs} full board run(s) are currently marked valid.'
     y = paragraph(c, y, f'Saved evidence includes {run_text}, stream_evaluation.json, board_check.json and cost_estimates.json. Twelve local tests passed, including host C++ parity, fixed-timeout serial handling, hub-reply validation, INFO-based live settings, the A1 HTTP contract and hub behavior. {valid_text} An instructor-provided unseen demo day remains pending.', SMALL)
+    y = paragraph(c, y, "Project source: <link href='https://github.com/Rafi-Sojan/Smart-Doorbell-Firmware' color='#126A87'>github.com/Rafi-Sojan/Smart-Doorbell-Firmware</link>.", SMALL)
     y = paragraph(c, y, "Energy reference: Espressif ESP32-S3 Series Datasheet, Table 5-9, https://documentation.espressif.com/esp32_s3_datasheet_en.pdf", SMALL)
     end(c, y)
     y = page(c, 8, "Contributions and LLM log")

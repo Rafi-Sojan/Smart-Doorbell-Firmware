@@ -1,6 +1,6 @@
 # Course project completion checklist
 
-Status checked against the firmware README and the course brief after the four full-day runs and board check.
+Status checked against the firmware README and the course brief after the four full-day runs, board check, and GitHub publication.
 
 | Requirement | Status | Evidence or remaining work |
 |---|---|---|
@@ -14,8 +14,8 @@ Status checked against the firmware README and the course brief after the four f
 | Show one deliberate before/after improvement | Complete with mixed generalization | Raising the gesture threshold from 0.80 to 0.85 improved day-one action precision from 94.1% to 97.0%, held recall at 32/38, and reduced false wakes from 24 to 12 per hour. On day two, recall fell from 34/35 to 30/35 while false wakes stayed at 12 per hour. |
 | Explain errors or near-misses and answer the four responsible-AI questions | Complete | The report contains three stream-error examples from the board score files and answers all four questions. |
 | Include individual contributions and the LLM log | Drafted with attribution limits | Assignment-specific contributions and earlier LLM logs were collected from the source repositories. Git authorship is recorded. Current capstone role ownership still needs team confirmation and must not be inferred from commit authorship. |
-| Provide the report, notebook outputs, models, flashed sketch, hub, run JSONs, and board check | Complete locally | The repository contains the notebook, models, exact sketch, hub code, four full run JSONs and their scores, the refreshed board check, build metadata, and the regenerated PDF. |
-| Provide a GitHub link | Not published from this session | The repository has an `origin` remote. No commit or push has been made. Publishing the student artifacts externally remains to be done. |
+| Provide the report, notebook outputs, models, flashed sketch, hub, run JSONs, and board check | Complete and published | The public repository contains the notebook, models, training audio pool, exact flashed binary and sketch, hub code, four full run JSONs and scores, refreshed board check, build metadata, contribution/LLM log, checklist, and regenerated PDF. |
+| Provide a GitHub link | Complete | The validated project package is published in the public `main` branch at https://github.com/Rafi-Sojan/Smart-Doorbell-Firmware. The team roster, source course PDF, old report, generated scenes, and temporary build files are excluded. |
 | Demonstrate on an instructor-provided unseen day | Pending external event | The unseen day number and live instructor demo are not available in the current workspace. |
 
 ## Verified transport correction
