@@ -1,0 +1,3487 @@
+{
+  "day1": {
+    "baseline": {
+      "word": {
+        "true": 15,
+        "found": 14,
+        "correct": 13,
+        "missed": 2,
+        "false": 1,
+        "recall": 0.867,
+        "precision": 0.929,
+        "latency_avg_s": 0.523,
+        "missed_list": [
+          [
+            48.819,
+            "stop"
+          ],
+          [
+            86.507,
+            "stop"
+          ]
+        ],
+        "false_list": [
+          [
+            171.59,
+            "off"
+          ]
+        ]
+      },
+      "gesture": {
+        "true": 30,
+        "found": 32,
+        "correct": 27,
+        "missed": 3,
+        "false": 5,
+        "recall": 0.9,
+        "precision": 0.844,
+        "latency_avg_s": 0.582,
+        "missed_list": [
+          [
+            21.904,
+            "knock"
+          ],
+          [
+            122.496,
+            "knock"
+          ],
+          [
+            159.188,
+            "knock"
+          ]
+        ],
+        "false_list": [
+          [
+            23.0,
+            "circle"
+          ],
+          [
+            27.8,
+            "circle"
+          ],
+          [
+            67.2,
+            "wave"
+          ],
+          [
+            182.4,
+            "wave"
+          ],
+          [
+            239.0,
+            "shake"
+          ]
+        ]
+      },
+      "actions": {
+        "true": 38,
+        "taken": 34,
+        "correct": 32,
+        "missed": 6,
+        "false": 2,
+        "recall": 0.842,
+        "precision": 0.941,
+        "latency_avg_s": 0.596,
+        "per_action": {
+          "cancel": {
+            "true": 1,
+            "correct": 1,
+            "false": 0
+          },
+          "message": {
+            "true": 7,
+            "correct": 6,
+            "false": 0
+          },
+          "ring": {
+            "true": 4,
+            "correct": 3,
+            "false": 0
+          },
+          "urgent": {
+            "true": 6,
+            "correct": 5,
+            "false": 0
+          },
+          "visitor": {
+            "true": 20,
+            "correct": 17,
+            "false": 2
+          }
+        },
+        "missed_list": [
+          [
+            21.904,
+            "visitor"
+          ],
+          [
+            25.93,
+            "message"
+          ],
+          [
+            122.496,
+            "visitor"
+          ],
+          [
+            126.226,
+            "ring"
+          ],
+          [
+            159.188,
+            "visitor"
+          ],
+          [
+            162.717,
+            "urgent"
+          ]
+        ],
+        "false_list": [
+          [
+            67.2,
+            "visitor"
+          ],
+          [
+            182.4,
+            "visitor"
+          ]
+        ]
+      },
+      "false_wakes_per_hour": 24.0
+    },
+    "final": {
+      "word": {
+        "true": 15,
+        "found": 14,
+        "correct": 13,
+        "missed": 2,
+        "false": 1,
+        "recall": 0.867,
+        "precision": 0.929,
+        "latency_avg_s": 0.523,
+        "missed_list": [
+          [
+            48.819,
+            "stop"
+          ],
+          [
+            86.507,
+            "stop"
+          ]
+        ],
+        "false_list": [
+          [
+            171.59,
+            "off"
+          ]
+        ]
+      },
+      "gesture": {
+        "true": 30,
+        "found": 31,
+        "correct": 27,
+        "missed": 3,
+        "false": 4,
+        "recall": 0.9,
+        "precision": 0.871,
+        "latency_avg_s": 0.582,
+        "missed_list": [
+          [
+            21.904,
+            "knock"
+          ],
+          [
+            122.496,
+            "knock"
+          ],
+          [
+            159.188,
+            "knock"
+          ]
+        ],
+        "false_list": [
+          [
+            23.0,
+            "circle"
+          ],
+          [
+            27.8,
+            "circle"
+          ],
+          [
+            182.4,
+            "wave"
+          ],
+          [
+            239.0,
+            "shake"
+          ]
+        ]
+      },
+      "actions": {
+        "true": 38,
+        "taken": 33,
+        "correct": 32,
+        "missed": 6,
+        "false": 1,
+        "recall": 0.842,
+        "precision": 0.97,
+        "latency_avg_s": 0.596,
+        "per_action": {
+          "cancel": {
+            "true": 1,
+            "correct": 1,
+            "false": 0
+          },
+          "message": {
+            "true": 7,
+            "correct": 6,
+            "false": 0
+          },
+          "ring": {
+            "true": 4,
+            "correct": 3,
+            "false": 0
+          },
+          "urgent": {
+            "true": 6,
+            "correct": 5,
+            "false": 0
+          },
+          "visitor": {
+            "true": 20,
+            "correct": 17,
+            "false": 1
+          }
+        },
+        "missed_list": [
+          [
+            21.904,
+            "visitor"
+          ],
+          [
+            25.93,
+            "message"
+          ],
+          [
+            122.496,
+            "visitor"
+          ],
+          [
+            126.226,
+            "ring"
+          ],
+          [
+            159.188,
+            "visitor"
+          ],
+          [
+            162.717,
+            "urgent"
+          ]
+        ],
+        "false_list": [
+          [
+            182.4,
+            "visitor"
+          ]
+        ]
+      },
+      "false_wakes_per_hour": 12.0
+    },
+    "host_feature_seconds": 0.25379310000062105,
+    "host_inference_seconds": [
+      0.4976592000002711,
+      0.40379740000025777
+    ]
+  },
+  "day2": {
+    "baseline": {
+      "word": {
+        "true": 14,
+        "found": 17,
+        "correct": 13,
+        "missed": 1,
+        "false": 4,
+        "recall": 0.929,
+        "precision": 0.765,
+        "latency_avg_s": 0.533,
+        "missed_list": [
+          [
+            236.826,
+            "go"
+          ]
+        ],
+        "false_list": [
+          [
+            78.59,
+            "off"
+          ],
+          [
+            83.59,
+            "off"
+          ],
+          [
+            85.19,
+            "go"
+          ],
+          [
+            210.99,
+            "on"
+          ]
+        ]
+      },
+      "gesture": {
+        "true": 26,
+        "found": 32,
+        "correct": 25,
+        "missed": 1,
+        "false": 7,
+        "recall": 0.962,
+        "precision": 0.781,
+        "latency_avg_s": 0.537,
+        "missed_list": [
+          [
+            289.455,
+            "shake"
+          ]
+        ],
+        "false_list": [
+          [
+            98.2,
+            "shake"
+          ],
+          [
+            158.4,
+            "shake"
+          ],
+          [
+            169.0,
+            "shake"
+          ],
+          [
+            232.6,
+            "tilt"
+          ],
+          [
+            234.6,
+            "circle"
+          ],
+          [
+            250.6,
+            "circle"
+          ],
+          [
+            291.0,
+            "wave"
+          ]
+        ]
+      },
+      "actions": {
+        "true": 35,
+        "taken": 36,
+        "correct": 34,
+        "missed": 1,
+        "false": 2,
+        "recall": 0.971,
+        "precision": 0.944,
+        "latency_avg_s": 0.531,
+        "per_action": {
+          "cancel": {
+            "true": 1,
+            "correct": 1,
+            "false": 0
+          },
+          "dnd": {
+            "true": 2,
+            "correct": 2,
+            "false": 1
+          },
+          "message": {
+            "true": 8,
+            "correct": 8,
+            "false": 0
+          },
+          "ring": {
+            "true": 2,
+            "correct": 2,
+            "false": 0
+          },
+          "urgent": {
+            "true": 5,
+            "correct": 4,
+            "false": 0
+          },
+          "visitor": {
+            "true": 17,
+            "correct": 17,
+            "false": 1
+          }
+        },
+        "missed_list": [
+          [
+            289.455,
+            "urgent"
+          ]
+        ],
+        "false_list": [
+          [
+            232.6,
+            "dnd"
+          ],
+          [
+            291.0,
+            "visitor"
+          ]
+        ]
+      },
+      "false_wakes_per_hour": 12.0
+    },
+    "host_baseline_seconds": 0.35102220000044326,
+    "final": {
+      "word": {
+        "true": 14,
+        "found": 17,
+        "correct": 13,
+        "missed": 1,
+        "false": 4,
+        "recall": 0.929,
+        "precision": 0.765,
+        "latency_avg_s": 0.533,
+        "missed_list": [
+          [
+            236.826,
+            "go"
+          ]
+        ],
+        "false_list": [
+          [
+            78.59,
+            "off"
+          ],
+          [
+            83.59,
+            "off"
+          ],
+          [
+            85.19,
+            "go"
+          ],
+          [
+            210.99,
+            "on"
+          ]
+        ]
+      },
+      "gesture": {
+        "true": 26,
+        "found": 30,
+        "correct": 23,
+        "missed": 3,
+        "false": 7,
+        "recall": 0.885,
+        "precision": 0.767,
+        "latency_avg_s": 0.517,
+        "missed_list": [
+          [
+            33.074,
+            "knock"
+          ],
+          [
+            144.609,
+            "knock"
+          ],
+          [
+            289.455,
+            "shake"
+          ]
+        ],
+        "false_list": [
+          [
+            98.2,
+            "shake"
+          ],
+          [
+            158.4,
+            "shake"
+          ],
+          [
+            169.0,
+            "shake"
+          ],
+          [
+            232.6,
+            "tilt"
+          ],
+          [
+            234.6,
+            "circle"
+          ],
+          [
+            250.6,
+            "circle"
+          ],
+          [
+            291.0,
+            "wave"
+          ]
+        ]
+      },
+      "actions": {
+        "true": 35,
+        "taken": 32,
+        "correct": 30,
+        "missed": 5,
+        "false": 2,
+        "recall": 0.857,
+        "precision": 0.938,
+        "latency_avg_s": 0.52,
+        "per_action": {
+          "cancel": {
+            "true": 1,
+            "correct": 1,
+            "false": 0
+          },
+          "dnd": {
+            "true": 2,
+            "correct": 2,
+            "false": 1
+          },
+          "message": {
+            "true": 8,
+            "correct": 6,
+            "false": 0
+          },
+          "ring": {
+            "true": 2,
+            "correct": 2,
+            "false": 0
+          },
+          "urgent": {
+            "true": 5,
+            "correct": 4,
+            "false": 0
+          },
+          "visitor": {
+            "true": 17,
+            "correct": 15,
+            "false": 1
+          }
+        },
+        "missed_list": [
+          [
+            33.074,
+            "visitor"
+          ],
+          [
+            36.59,
+            "message"
+          ],
+          [
+            144.609,
+            "visitor"
+          ],
+          [
+            147.471,
+            "message"
+          ],
+          [
+            289.455,
+            "urgent"
+          ]
+        ],
+        "false_list": [
+          [
+            232.6,
+            "dnd"
+          ],
+          [
+            291.0,
+            "visitor"
+          ]
+        ]
+      },
+      "false_wakes_per_hour": 12.0
+    },
+    "host_final_seconds": 0.3563101999989158
+  },
+  "selected_settings": {
+    "gest_thr": 0.85
+  },
+  "day1_trials": [
+    {
+      "settings": {
+        "word_thr": 0.9
+      },
+      "action_f1": 0.8887515423443635,
+      "scores": {
+        "word": {
+          "true": 15,
+          "found": 14,
+          "correct": 13,
+          "missed": 2,
+          "false": 1,
+          "recall": 0.867,
+          "precision": 0.929,
+          "latency_avg_s": 0.523,
+          "missed_list": [
+            [
+              48.819,
+              "stop"
+            ],
+            [
+              86.507,
+              "stop"
+            ]
+          ],
+          "false_list": [
+            [
+              171.59,
+              "off"
+            ]
+          ]
+        },
+        "gesture": {
+          "true": 30,
+          "found": 32,
+          "correct": 27,
+          "missed": 3,
+          "false": 5,
+          "recall": 0.9,
+          "precision": 0.844,
+          "latency_avg_s": 0.582,
+          "missed_list": [
+            [
+              21.904,
+              "knock"
+            ],
+            [
+              122.496,
+              "knock"
+            ],
+            [
+              159.188,
+              "knock"
+            ]
+          ],
+          "false_list": [
+            [
+              23.0,
+              "circle"
+            ],
+            [
+              27.8,
+              "circle"
+            ],
+            [
+              67.2,
+              "wave"
+            ],
+            [
+              182.4,
+              "wave"
+            ],
+            [
+              239.0,
+              "shake"
+            ]
+          ]
+        },
+        "actions": {
+          "true": 38,
+          "taken": 34,
+          "correct": 32,
+          "missed": 6,
+          "false": 2,
+          "recall": 0.842,
+          "precision": 0.941,
+          "latency_avg_s": 0.596,
+          "per_action": {
+            "cancel": {
+              "true": 1,
+              "correct": 1,
+              "false": 0
+            },
+            "message": {
+              "true": 7,
+              "correct": 6,
+              "false": 0
+            },
+            "ring": {
+              "true": 4,
+              "correct": 3,
+              "false": 0
+            },
+            "urgent": {
+              "true": 6,
+              "correct": 5,
+              "false": 0
+            },
+            "visitor": {
+              "true": 20,
+              "correct": 17,
+              "false": 2
+            }
+          },
+          "missed_list": [
+            [
+              21.904,
+              "visitor"
+            ],
+            [
+              25.93,
+              "message"
+            ],
+            [
+              122.496,
+              "visitor"
+            ],
+            [
+              126.226,
+              "ring"
+            ],
+            [
+              159.188,
+              "visitor"
+            ],
+            [
+              162.717,
+              "urgent"
+            ]
+          ],
+          "false_list": [
+            [
+              67.2,
+              "visitor"
+            ],
+            [
+              182.4,
+              "visitor"
+            ]
+          ]
+        },
+        "false_wakes_per_hour": 24.0
+      }
+    },
+    {
+      "settings": {
+        "gest_thr": 0.9
+      },
+      "action_f1": 0.8693819009675583,
+      "scores": {
+        "word": {
+          "true": 15,
+          "found": 14,
+          "correct": 13,
+          "missed": 2,
+          "false": 1,
+          "recall": 0.867,
+          "precision": 0.929,
+          "latency_avg_s": 0.523,
+          "missed_list": [
+            [
+              48.819,
+              "stop"
+            ],
+            [
+              86.507,
+              "stop"
+            ]
+          ],
+          "false_list": [
+            [
+              171.59,
+              "off"
+            ]
+          ]
+        },
+        "gesture": {
+          "true": 30,
+          "found": 29,
+          "correct": 26,
+          "missed": 4,
+          "false": 3,
+          "recall": 0.867,
+          "precision": 0.897,
+          "latency_avg_s": 0.673,
+          "missed_list": [
+            [
+              21.904,
+              "knock"
+            ],
+            [
+              122.496,
+              "knock"
+            ],
+            [
+              159.188,
+              "knock"
+            ],
+            [
+              264.793,
+              "knock"
+            ]
+          ],
+          "false_list": [
+            [
+              27.8,
+              "circle"
+            ],
+            [
+              182.4,
+              "wave"
+            ],
+            [
+              239.0,
+              "shake"
+            ]
+          ]
+        },
+        "actions": {
+          "true": 38,
+          "taken": 31,
+          "correct": 30,
+          "missed": 8,
+          "false": 1,
+          "recall": 0.789,
+          "precision": 0.968,
+          "latency_avg_s": 0.674,
+          "per_action": {
+            "cancel": {
+              "true": 1,
+              "correct": 1,
+              "false": 0
+            },
+            "message": {
+              "true": 7,
+              "correct": 5,
+              "false": 0
+            },
+            "ring": {
+              "true": 4,
+              "correct": 3,
+              "false": 0
+            },
+            "urgent": {
+              "true": 6,
+              "correct": 5,
+              "false": 0
+            },
+            "visitor": {
+              "true": 20,
+              "correct": 16,
+              "false": 1
+            }
+          },
+          "missed_list": [
+            [
+              21.904,
+              "visitor"
+            ],
+            [
+              25.93,
+              "message"
+            ],
+            [
+              122.496,
+              "visitor"
+            ],
+            [
+              126.226,
+              "ring"
+            ],
+            [
+              159.188,
+              "visitor"
+            ],
+            [
+              162.717,
+              "urgent"
+            ],
+            [
+              264.793,
+              "visitor"
+            ],
+            [
+              267.561,
+              "message"
+            ]
+          ],
+          "false_list": [
+            [
+              182.4,
+              "visitor"
+            ]
+          ]
+        },
+        "false_wakes_per_hour": 12.0
+      }
+    },
+    {
+      "settings": {
+        "word_need": 3
+      },
+      "action_f1": 0.8731897435897435,
+      "scores": {
+        "word": {
+          "true": 15,
+          "found": 12,
+          "correct": 11,
+          "missed": 4,
+          "false": 1,
+          "recall": 0.733,
+          "precision": 0.917,
+          "latency_avg_s": 0.696,
+          "missed_list": [
+            [
+              48.819,
+              "stop"
+            ],
+            [
+              86.507,
+              "stop"
+            ],
+            [
+              126.226,
+              "go"
+            ],
+            [
+              183.015,
+              "go"
+            ]
+          ],
+          "false_list": [
+            [
+              171.79,
+              "off"
+            ]
+          ]
+        },
+        "gesture": {
+          "true": 30,
+          "found": 32,
+          "correct": 27,
+          "missed": 3,
+          "false": 5,
+          "recall": 0.9,
+          "precision": 0.844,
+          "latency_avg_s": 0.582,
+          "missed_list": [
+            [
+              21.904,
+              "knock"
+            ],
+            [
+              122.496,
+              "knock"
+            ],
+            [
+              159.188,
+              "knock"
+            ]
+          ],
+          "false_list": [
+            [
+              23.0,
+              "circle"
+            ],
+            [
+              27.8,
+              "circle"
+            ],
+            [
+              67.2,
+              "wave"
+            ],
+            [
+              182.4,
+              "wave"
+            ],
+            [
+              239.0,
+              "shake"
+            ]
+          ]
+        },
+        "actions": {
+          "true": 38,
+          "taken": 33,
+          "correct": 31,
+          "missed": 7,
+          "false": 2,
+          "recall": 0.816,
+          "precision": 0.939,
+          "latency_avg_s": 0.629,
+          "per_action": {
+            "cancel": {
+              "true": 1,
+              "correct": 1,
+              "false": 0
+            },
+            "message": {
+              "true": 7,
+              "correct": 6,
+              "false": 0
+            },
+            "ring": {
+              "true": 4,
+              "correct": 2,
+              "false": 0
+            },
+            "urgent": {
+              "true": 6,
+              "correct": 5,
+              "false": 0
+            },
+            "visitor": {
+              "true": 20,
+              "correct": 17,
+              "false": 2
+            }
+          },
+          "missed_list": [
+            [
+              21.904,
+              "visitor"
+            ],
+            [
+              25.93,
+              "message"
+            ],
+            [
+              122.496,
+              "visitor"
+            ],
+            [
+              126.226,
+              "ring"
+            ],
+            [
+              159.188,
+              "visitor"
+            ],
+            [
+              162.717,
+              "urgent"
+            ],
+            [
+              183.015,
+              "ring"
+            ]
+          ],
+          "false_list": [
+            [
+              67.2,
+              "visitor"
+            ],
+            [
+              182.4,
+              "visitor"
+            ]
+          ]
+        },
+        "false_wakes_per_hour": 24.0
+      }
+    },
+    {
+      "settings": {
+        "gest_need": 3
+      },
+      "action_f1": 0.7299672131147541,
+      "scores": {
+        "word": {
+          "true": 15,
+          "found": 14,
+          "correct": 13,
+          "missed": 2,
+          "false": 1,
+          "recall": 0.867,
+          "precision": 0.929,
+          "latency_avg_s": 0.523,
+          "missed_list": [
+            [
+              48.819,
+              "stop"
+            ],
+            [
+              86.507,
+              "stop"
+            ]
+          ],
+          "false_list": [
+            [
+              171.59,
+              "off"
+            ]
+          ]
+        },
+        "gesture": {
+          "true": 30,
+          "found": 26,
+          "correct": 22,
+          "missed": 8,
+          "false": 4,
+          "recall": 0.733,
+          "precision": 0.846,
+          "latency_avg_s": 0.742,
+          "missed_list": [
+            [
+              21.904,
+              "knock"
+            ],
+            [
+              96.719,
+              "circle"
+            ],
+            [
+              122.496,
+              "knock"
+            ],
+            [
+              133.656,
+              "knock"
+            ],
+            [
+              143.731,
+              "wave"
+            ],
+            [
+              159.188,
+              "knock"
+            ],
+            [
+              264.793,
+              "knock"
+            ],
+            [
+              287.708,
+              "knock"
+            ]
+          ],
+          "false_list": [
+            [
+              28.0,
+              "circle"
+            ],
+            [
+              98.6,
+              "tilt"
+            ],
+            [
+              182.6,
+              "wave"
+            ],
+            [
+              239.2,
+              "shake"
+            ]
+          ]
+        },
+        "actions": {
+          "true": 38,
+          "taken": 25,
+          "correct": 23,
+          "missed": 15,
+          "false": 2,
+          "recall": 0.605,
+          "precision": 0.92,
+          "latency_avg_s": 0.719,
+          "per_action": {
+            "cancel": {
+              "true": 1,
+              "correct": 1,
+              "false": 0
+            },
+            "dnd": {
+              "true": 0,
+              "correct": 0,
+              "false": 1
+            },
+            "message": {
+              "true": 7,
+              "correct": 2,
+              "false": 0
+            },
+            "ring": {
+              "true": 4,
+              "correct": 3,
+              "false": 0
+            },
+            "urgent": {
+              "true": 6,
+              "correct": 4,
+              "false": 0
+            },
+            "visitor": {
+              "true": 20,
+              "correct": 13,
+              "false": 1
+            }
+          },
+          "missed_list": [
+            [
+              21.904,
+              "visitor"
+            ],
+            [
+              25.93,
+              "message"
+            ],
+            [
+              96.719,
+              "message"
+            ],
+            [
+              122.496,
+              "visitor"
+            ],
+            [
+              126.226,
+              "ring"
+            ],
+            [
+              133.656,
+              "visitor"
+            ],
+            [
+              136.305,
+              "message"
+            ],
+            [
+              143.731,
+              "visitor"
+            ],
+            [
+              147.253,
+              "urgent"
+            ],
+            [
+              159.188,
+              "visitor"
+            ],
+            [
+              162.717,
+              "urgent"
+            ],
+            [
+              264.793,
+              "visitor"
+            ],
+            [
+              267.561,
+              "message"
+            ],
+            [
+              287.708,
+              "visitor"
+            ],
+            [
+              290.919,
+              "message"
+            ]
+          ],
+          "false_list": [
+            [
+              98.6,
+              "dnd"
+            ],
+            [
+              182.6,
+              "visitor"
+            ]
+          ]
+        },
+        "false_wakes_per_hour": 12.0
+      }
+    },
+    {
+      "settings": {
+        "word_thr": 0.7
+      },
+      "action_f1": 0.8887515423443635,
+      "scores": {
+        "word": {
+          "true": 15,
+          "found": 15,
+          "correct": 14,
+          "missed": 1,
+          "false": 1,
+          "recall": 0.933,
+          "precision": 0.933,
+          "latency_avg_s": 0.534,
+          "missed_list": [
+            [
+              48.819,
+              "stop"
+            ]
+          ],
+          "false_list": [
+            [
+              171.59,
+              "off"
+            ]
+          ]
+        },
+        "gesture": {
+          "true": 30,
+          "found": 32,
+          "correct": 27,
+          "missed": 3,
+          "false": 5,
+          "recall": 0.9,
+          "precision": 0.844,
+          "latency_avg_s": 0.582,
+          "missed_list": [
+            [
+              21.904,
+              "knock"
+            ],
+            [
+              122.496,
+              "knock"
+            ],
+            [
+              159.188,
+              "knock"
+            ]
+          ],
+          "false_list": [
+            [
+              23.0,
+              "circle"
+            ],
+            [
+              27.8,
+              "circle"
+            ],
+            [
+              67.2,
+              "wave"
+            ],
+            [
+              182.4,
+              "wave"
+            ],
+            [
+              239.0,
+              "shake"
+            ]
+          ]
+        },
+        "actions": {
+          "true": 38,
+          "taken": 34,
+          "correct": 32,
+          "missed": 6,
+          "false": 2,
+          "recall": 0.842,
+          "precision": 0.941,
+          "latency_avg_s": 0.596,
+          "per_action": {
+            "cancel": {
+              "true": 1,
+              "correct": 1,
+              "false": 0
+            },
+            "message": {
+              "true": 7,
+              "correct": 6,
+              "false": 0
+            },
+            "ring": {
+              "true": 4,
+              "correct": 3,
+              "false": 0
+            },
+            "urgent": {
+              "true": 6,
+              "correct": 5,
+              "false": 0
+            },
+            "visitor": {
+              "true": 20,
+              "correct": 17,
+              "false": 2
+            }
+          },
+          "missed_list": [
+            [
+              21.904,
+              "visitor"
+            ],
+            [
+              25.93,
+              "message"
+            ],
+            [
+              122.496,
+              "visitor"
+            ],
+            [
+              126.226,
+              "ring"
+            ],
+            [
+              159.188,
+              "visitor"
+            ],
+            [
+              162.717,
+              "urgent"
+            ]
+          ],
+          "false_list": [
+            [
+              67.2,
+              "visitor"
+            ],
+            [
+              182.4,
+              "visitor"
+            ]
+          ]
+        },
+        "false_wakes_per_hour": 24.0
+      }
+    },
+    {
+      "settings": {
+        "gest_thr": 0.7
+      },
+      "action_f1": 0.8887515423443635,
+      "scores": {
+        "word": {
+          "true": 15,
+          "found": 14,
+          "correct": 13,
+          "missed": 2,
+          "false": 1,
+          "recall": 0.867,
+          "precision": 0.929,
+          "latency_avg_s": 0.523,
+          "missed_list": [
+            [
+              48.819,
+              "stop"
+            ],
+            [
+              86.507,
+              "stop"
+            ]
+          ],
+          "false_list": [
+            [
+              171.59,
+              "off"
+            ]
+          ]
+        },
+        "gesture": {
+          "true": 30,
+          "found": 32,
+          "correct": 27,
+          "missed": 3,
+          "false": 5,
+          "recall": 0.9,
+          "precision": 0.844,
+          "latency_avg_s": 0.523,
+          "missed_list": [
+            [
+              21.904,
+              "knock"
+            ],
+            [
+              122.496,
+              "knock"
+            ],
+            [
+              159.188,
+              "knock"
+            ]
+          ],
+          "false_list": [
+            [
+              23.0,
+              "circle"
+            ],
+            [
+              27.8,
+              "circle"
+            ],
+            [
+              67.0,
+              "wave"
+            ],
+            [
+              182.4,
+              "wave"
+            ],
+            [
+              239.0,
+              "shake"
+            ]
+          ]
+        },
+        "actions": {
+          "true": 38,
+          "taken": 34,
+          "correct": 32,
+          "missed": 6,
+          "false": 2,
+          "recall": 0.842,
+          "precision": 0.941,
+          "latency_avg_s": 0.546,
+          "per_action": {
+            "cancel": {
+              "true": 1,
+              "correct": 1,
+              "false": 0
+            },
+            "message": {
+              "true": 7,
+              "correct": 6,
+              "false": 0
+            },
+            "ring": {
+              "true": 4,
+              "correct": 3,
+              "false": 0
+            },
+            "urgent": {
+              "true": 6,
+              "correct": 5,
+              "false": 0
+            },
+            "visitor": {
+              "true": 20,
+              "correct": 17,
+              "false": 2
+            }
+          },
+          "missed_list": [
+            [
+              21.904,
+              "visitor"
+            ],
+            [
+              25.93,
+              "message"
+            ],
+            [
+              122.496,
+              "visitor"
+            ],
+            [
+              126.226,
+              "ring"
+            ],
+            [
+              159.188,
+              "visitor"
+            ],
+            [
+              162.717,
+              "urgent"
+            ]
+          ],
+          "false_list": [
+            [
+              67.0,
+              "visitor"
+            ],
+            [
+              182.4,
+              "visitor"
+            ]
+          ]
+        },
+        "false_wakes_per_hour": 24.0
+      }
+    },
+    {
+      "settings": {
+        "gest_thr": 0.85
+      },
+      "action_f1": 0.9014790286975717,
+      "scores": {
+        "word": {
+          "true": 15,
+          "found": 14,
+          "correct": 13,
+          "missed": 2,
+          "false": 1,
+          "recall": 0.867,
+          "precision": 0.929,
+          "latency_avg_s": 0.523,
+          "missed_list": [
+            [
+              48.819,
+              "stop"
+            ],
+            [
+              86.507,
+              "stop"
+            ]
+          ],
+          "false_list": [
+            [
+              171.59,
+              "off"
+            ]
+          ]
+        },
+        "gesture": {
+          "true": 30,
+          "found": 31,
+          "correct": 27,
+          "missed": 3,
+          "false": 4,
+          "recall": 0.9,
+          "precision": 0.871,
+          "latency_avg_s": 0.582,
+          "missed_list": [
+            [
+              21.904,
+              "knock"
+            ],
+            [
+              122.496,
+              "knock"
+            ],
+            [
+              159.188,
+              "knock"
+            ]
+          ],
+          "false_list": [
+            [
+              23.0,
+              "circle"
+            ],
+            [
+              27.8,
+              "circle"
+            ],
+            [
+              182.4,
+              "wave"
+            ],
+            [
+              239.0,
+              "shake"
+            ]
+          ]
+        },
+        "actions": {
+          "true": 38,
+          "taken": 33,
+          "correct": 32,
+          "missed": 6,
+          "false": 1,
+          "recall": 0.842,
+          "precision": 0.97,
+          "latency_avg_s": 0.596,
+          "per_action": {
+            "cancel": {
+              "true": 1,
+              "correct": 1,
+              "false": 0
+            },
+            "message": {
+              "true": 7,
+              "correct": 6,
+              "false": 0
+            },
+            "ring": {
+              "true": 4,
+              "correct": 3,
+              "false": 0
+            },
+            "urgent": {
+              "true": 6,
+              "correct": 5,
+              "false": 0
+            },
+            "visitor": {
+              "true": 20,
+              "correct": 17,
+              "false": 1
+            }
+          },
+          "missed_list": [
+            [
+              21.904,
+              "visitor"
+            ],
+            [
+              25.93,
+              "message"
+            ],
+            [
+              122.496,
+              "visitor"
+            ],
+            [
+              126.226,
+              "ring"
+            ],
+            [
+              159.188,
+              "visitor"
+            ],
+            [
+              162.717,
+              "urgent"
+            ]
+          ],
+          "false_list": [
+            [
+              182.4,
+              "visitor"
+            ]
+          ]
+        },
+        "false_wakes_per_hour": 12.0
+      }
+    },
+    {
+      "settings": {
+        "gest_thr": 0.95
+      },
+      "action_f1": 0.7878933663980162,
+      "scores": {
+        "word": {
+          "true": 15,
+          "found": 14,
+          "correct": 13,
+          "missed": 2,
+          "false": 1,
+          "recall": 0.867,
+          "precision": 0.929,
+          "latency_avg_s": 0.523,
+          "missed_list": [
+            [
+              48.819,
+              "stop"
+            ],
+            [
+              86.507,
+              "stop"
+            ]
+          ],
+          "false_list": [
+            [
+              171.59,
+              "off"
+            ]
+          ]
+        },
+        "gesture": {
+          "true": 30,
+          "found": 26,
+          "correct": 23,
+          "missed": 7,
+          "false": 3,
+          "recall": 0.767,
+          "precision": 0.885,
+          "latency_avg_s": 0.721,
+          "missed_list": [
+            [
+              21.904,
+              "knock"
+            ],
+            [
+              96.719,
+              "circle"
+            ],
+            [
+              122.496,
+              "knock"
+            ],
+            [
+              133.656,
+              "knock"
+            ],
+            [
+              159.188,
+              "knock"
+            ],
+            [
+              264.793,
+              "knock"
+            ],
+            [
+              280.709,
+              "circle"
+            ]
+          ],
+          "false_list": [
+            [
+              98.0,
+              "shake"
+            ],
+            [
+              182.4,
+              "wave"
+            ],
+            [
+              239.2,
+              "shake"
+            ]
+          ]
+        },
+        "actions": {
+          "true": 38,
+          "taken": 28,
+          "correct": 26,
+          "missed": 12,
+          "false": 2,
+          "recall": 0.684,
+          "precision": 0.929,
+          "latency_avg_s": 0.686,
+          "per_action": {
+            "cancel": {
+              "true": 1,
+              "correct": 1,
+              "false": 0
+            },
+            "message": {
+              "true": 7,
+              "correct": 2,
+              "false": 0
+            },
+            "ring": {
+              "true": 4,
+              "correct": 3,
+              "false": 0
+            },
+            "urgent": {
+              "true": 6,
+              "correct": 5,
+              "false": 1
+            },
+            "visitor": {
+              "true": 20,
+              "correct": 15,
+              "false": 1
+            }
+          },
+          "missed_list": [
+            [
+              21.904,
+              "visitor"
+            ],
+            [
+              25.93,
+              "message"
+            ],
+            [
+              96.719,
+              "message"
+            ],
+            [
+              122.496,
+              "visitor"
+            ],
+            [
+              126.226,
+              "ring"
+            ],
+            [
+              133.656,
+              "visitor"
+            ],
+            [
+              136.305,
+              "message"
+            ],
+            [
+              159.188,
+              "visitor"
+            ],
+            [
+              162.717,
+              "urgent"
+            ],
+            [
+              264.793,
+              "visitor"
+            ],
+            [
+              267.561,
+              "message"
+            ],
+            [
+              280.709,
+              "message"
+            ]
+          ],
+          "false_list": [
+            [
+              98.0,
+              "urgent"
+            ],
+            [
+              182.4,
+              "visitor"
+            ]
+          ]
+        },
+        "false_wakes_per_hour": 12.0
+      }
+    },
+    {
+      "settings": {
+        "gest_cool": 3
+      },
+      "action_f1": 0.8859428571428571,
+      "scores": {
+        "word": {
+          "true": 15,
+          "found": 14,
+          "correct": 13,
+          "missed": 2,
+          "false": 1,
+          "recall": 0.867,
+          "precision": 0.929,
+          "latency_avg_s": 0.523,
+          "missed_list": [
+            [
+              48.819,
+              "stop"
+            ],
+            [
+              86.507,
+              "stop"
+            ]
+          ],
+          "false_list": [
+            [
+              171.59,
+              "off"
+            ]
+          ]
+        },
+        "gesture": {
+          "true": 30,
+          "found": 28,
+          "correct": 26,
+          "missed": 4,
+          "false": 2,
+          "recall": 0.867,
+          "precision": 0.929,
+          "latency_avg_s": 0.66,
+          "missed_list": [
+            [
+              21.904,
+              "knock"
+            ],
+            [
+              122.496,
+              "knock"
+            ],
+            [
+              159.188,
+              "knock"
+            ],
+            [
+              196.434,
+              "shake"
+            ]
+          ],
+          "false_list": [
+            [
+              23.0,
+              "circle"
+            ],
+            [
+              197.4,
+              "knock"
+            ]
+          ]
+        },
+        "actions": {
+          "true": 38,
+          "taken": 32,
+          "correct": 31,
+          "missed": 7,
+          "false": 1,
+          "recall": 0.816,
+          "precision": 0.969,
+          "latency_avg_s": 0.655,
+          "per_action": {
+            "cancel": {
+              "true": 1,
+              "correct": 1,
+              "false": 0
+            },
+            "message": {
+              "true": 7,
+              "correct": 6,
+              "false": 0
+            },
+            "ring": {
+              "true": 4,
+              "correct": 3,
+              "false": 0
+            },
+            "urgent": {
+              "true": 6,
+              "correct": 4,
+              "false": 0
+            },
+            "visitor": {
+              "true": 20,
+              "correct": 17,
+              "false": 1
+            }
+          },
+          "missed_list": [
+            [
+              21.904,
+              "visitor"
+            ],
+            [
+              25.93,
+              "message"
+            ],
+            [
+              122.496,
+              "visitor"
+            ],
+            [
+              126.226,
+              "ring"
+            ],
+            [
+              159.188,
+              "visitor"
+            ],
+            [
+              162.717,
+              "urgent"
+            ],
+            [
+              196.434,
+              "urgent"
+            ]
+          ],
+          "false_list": [
+            [
+              197.4,
+              "visitor"
+            ]
+          ]
+        },
+        "false_wakes_per_hour": 12.0
+      }
+    },
+    {
+      "settings": {
+        "gest_cool": 4
+      },
+      "action_f1": 0.8402885747938752,
+      "scores": {
+        "word": {
+          "true": 15,
+          "found": 14,
+          "correct": 13,
+          "missed": 2,
+          "false": 1,
+          "recall": 0.867,
+          "precision": 0.929,
+          "latency_avg_s": 0.523,
+          "missed_list": [
+            [
+              48.819,
+              "stop"
+            ],
+            [
+              86.507,
+              "stop"
+            ]
+          ],
+          "false_list": [
+            [
+              171.59,
+              "off"
+            ]
+          ]
+        },
+        "gesture": {
+          "true": 30,
+          "found": 27,
+          "correct": 24,
+          "missed": 6,
+          "false": 3,
+          "recall": 0.8,
+          "precision": 0.889,
+          "latency_avg_s": 0.869,
+          "missed_list": [
+            [
+              21.904,
+              "knock"
+            ],
+            [
+              96.719,
+              "circle"
+            ],
+            [
+              122.496,
+              "knock"
+            ],
+            [
+              147.253,
+              "shake"
+            ],
+            [
+              159.188,
+              "knock"
+            ],
+            [
+              267.561,
+              "circle"
+            ]
+          ],
+          "false_list": [
+            [
+              23.0,
+              "circle"
+            ],
+            [
+              98.4,
+              "tilt"
+            ],
+            [
+              149.0,
+              "knock"
+            ]
+          ]
+        },
+        "actions": {
+          "true": 38,
+          "taken": 31,
+          "correct": 29,
+          "missed": 9,
+          "false": 2,
+          "recall": 0.763,
+          "precision": 0.935,
+          "latency_avg_s": 0.793,
+          "per_action": {
+            "cancel": {
+              "true": 1,
+              "correct": 1,
+              "false": 0
+            },
+            "dnd": {
+              "true": 0,
+              "correct": 0,
+              "false": 1
+            },
+            "message": {
+              "true": 7,
+              "correct": 4,
+              "false": 0
+            },
+            "ring": {
+              "true": 4,
+              "correct": 3,
+              "false": 0
+            },
+            "urgent": {
+              "true": 6,
+              "correct": 4,
+              "false": 0
+            },
+            "visitor": {
+              "true": 20,
+              "correct": 17,
+              "false": 1
+            }
+          },
+          "missed_list": [
+            [
+              21.904,
+              "visitor"
+            ],
+            [
+              25.93,
+              "message"
+            ],
+            [
+              96.719,
+              "message"
+            ],
+            [
+              122.496,
+              "visitor"
+            ],
+            [
+              126.226,
+              "ring"
+            ],
+            [
+              147.253,
+              "urgent"
+            ],
+            [
+              159.188,
+              "visitor"
+            ],
+            [
+              162.717,
+              "urgent"
+            ],
+            [
+              267.561,
+              "message"
+            ]
+          ],
+          "false_list": [
+            [
+              98.4,
+              "dnd"
+            ],
+            [
+              149.0,
+              "visitor"
+            ]
+          ]
+        },
+        "false_wakes_per_hour": 12.0
+      }
+    },
+    {
+      "settings": {
+        "gest_cool": 5
+      },
+      "action_f1": 0.7745098039215685,
+      "scores": {
+        "word": {
+          "true": 15,
+          "found": 14,
+          "correct": 13,
+          "missed": 2,
+          "false": 1,
+          "recall": 0.867,
+          "precision": 0.929,
+          "latency_avg_s": 0.523,
+          "missed_list": [
+            [
+              48.819,
+              "stop"
+            ],
+            [
+              86.507,
+              "stop"
+            ]
+          ],
+          "false_list": [
+            [
+              171.59,
+              "off"
+            ]
+          ]
+        },
+        "gesture": {
+          "true": 30,
+          "found": 20,
+          "correct": 19,
+          "missed": 11,
+          "false": 1,
+          "recall": 0.633,
+          "precision": 0.95,
+          "latency_avg_s": 0.748,
+          "missed_list": [
+            [
+              21.904,
+              "knock"
+            ],
+            [
+              96.719,
+              "circle"
+            ],
+            [
+              122.496,
+              "knock"
+            ],
+            [
+              147.253,
+              "shake"
+            ],
+            [
+              159.188,
+              "knock"
+            ],
+            [
+              196.434,
+              "shake"
+            ],
+            [
+              208.21,
+              "shake"
+            ],
+            [
+              219.808,
+              "shake"
+            ],
+            [
+              237.008,
+              "shake"
+            ],
+            [
+              267.561,
+              "circle"
+            ],
+            [
+              280.709,
+              "circle"
+            ]
+          ],
+          "false_list": [
+            [
+              23.0,
+              "circle"
+            ]
+          ]
+        },
+        "actions": {
+          "true": 38,
+          "taken": 24,
+          "correct": 24,
+          "missed": 14,
+          "false": 0,
+          "recall": 0.632,
+          "precision": 1.0,
+          "latency_avg_s": 0.641,
+          "per_action": {
+            "cancel": {
+              "true": 1,
+              "correct": 1,
+              "false": 0
+            },
+            "message": {
+              "true": 7,
+              "correct": 3,
+              "false": 0
+            },
+            "ring": {
+              "true": 4,
+              "correct": 3,
+              "false": 0
+            },
+            "urgent": {
+              "true": 6,
+              "correct": 0,
+              "false": 0
+            },
+            "visitor": {
+              "true": 20,
+              "correct": 17,
+              "false": 0
+            }
+          },
+          "missed_list": [
+            [
+              21.904,
+              "visitor"
+            ],
+            [
+              25.93,
+              "message"
+            ],
+            [
+              96.719,
+              "message"
+            ],
+            [
+              122.496,
+              "visitor"
+            ],
+            [
+              126.226,
+              "ring"
+            ],
+            [
+              147.253,
+              "urgent"
+            ],
+            [
+              159.188,
+              "visitor"
+            ],
+            [
+              162.717,
+              "urgent"
+            ],
+            [
+              196.434,
+              "urgent"
+            ],
+            [
+              208.21,
+              "urgent"
+            ],
+            [
+              219.808,
+              "urgent"
+            ],
+            [
+              237.008,
+              "urgent"
+            ],
+            [
+              267.561,
+              "message"
+            ],
+            [
+              280.709,
+              "message"
+            ]
+          ],
+          "false_list": []
+        },
+        "false_wakes_per_hour": 0.0
+      }
+    },
+    {
+      "settings": {
+        "gest_hop": 5
+      },
+      "action_f1": 0.895,
+      "scores": {
+        "word": {
+          "true": 15,
+          "found": 14,
+          "correct": 13,
+          "missed": 2,
+          "false": 1,
+          "recall": 0.867,
+          "precision": 0.929,
+          "latency_avg_s": 0.523,
+          "missed_list": [
+            [
+              48.819,
+              "stop"
+            ],
+            [
+              86.507,
+              "stop"
+            ]
+          ],
+          "false_list": [
+            [
+              171.59,
+              "off"
+            ]
+          ]
+        },
+        "gesture": {
+          "true": 30,
+          "found": 36,
+          "correct": 28,
+          "missed": 2,
+          "false": 8,
+          "recall": 0.933,
+          "precision": 0.778,
+          "latency_avg_s": 0.504,
+          "missed_list": [
+            [
+              21.904,
+              "knock"
+            ],
+            [
+              264.793,
+              "knock"
+            ]
+          ],
+          "false_list": [
+            [
+              23.1,
+              "circle"
+            ],
+            [
+              27.7,
+              "circle"
+            ],
+            [
+              67.0,
+              "wave"
+            ],
+            [
+              146.1,
+              "wave"
+            ],
+            [
+              182.3,
+              "wave"
+            ],
+            [
+              219.1,
+              "wave"
+            ],
+            [
+              238.8,
+              "shake"
+            ],
+            [
+              266.4,
+              "circle"
+            ]
+          ]
+        },
+        "actions": {
+          "true": 38,
+          "taken": 38,
+          "correct": 34,
+          "missed": 4,
+          "false": 4,
+          "recall": 0.895,
+          "precision": 0.895,
+          "latency_avg_s": 0.517,
+          "per_action": {
+            "cancel": {
+              "true": 1,
+              "correct": 1,
+              "false": 0
+            },
+            "message": {
+              "true": 7,
+              "correct": 5,
+              "false": 0
+            },
+            "ring": {
+              "true": 4,
+              "correct": 4,
+              "false": 0
+            },
+            "urgent": {
+              "true": 6,
+              "correct": 6,
+              "false": 0
+            },
+            "visitor": {
+              "true": 20,
+              "correct": 18,
+              "false": 4
+            }
+          },
+          "missed_list": [
+            [
+              21.904,
+              "visitor"
+            ],
+            [
+              25.93,
+              "message"
+            ],
+            [
+              264.793,
+              "visitor"
+            ],
+            [
+              267.561,
+              "message"
+            ]
+          ],
+          "false_list": [
+            [
+              67.0,
+              "visitor"
+            ],
+            [
+              146.1,
+              "visitor"
+            ],
+            [
+              182.3,
+              "visitor"
+            ],
+            [
+              219.1,
+              "visitor"
+            ]
+          ]
+        },
+        "false_wakes_per_hour": 48.0
+      }
+    },
+    {
+      "settings": {
+        "gest_hop": 15
+      },
+      "action_f1": 0.800093052109181,
+      "scores": {
+        "word": {
+          "true": 15,
+          "found": 14,
+          "correct": 13,
+          "missed": 2,
+          "false": 1,
+          "recall": 0.867,
+          "precision": 0.929,
+          "latency_avg_s": 0.523,
+          "missed_list": [
+            [
+              48.819,
+              "stop"
+            ],
+            [
+              86.507,
+              "stop"
+            ]
+          ],
+          "false_list": [
+            [
+              171.59,
+              "off"
+            ]
+          ]
+        },
+        "gesture": {
+          "true": 30,
+          "found": 30,
+          "correct": 24,
+          "missed": 6,
+          "false": 6,
+          "recall": 0.8,
+          "precision": 0.8,
+          "latency_avg_s": 0.747,
+          "missed_list": [
+            [
+              21.904,
+              "knock"
+            ],
+            [
+              96.719,
+              "circle"
+            ],
+            [
+              133.656,
+              "knock"
+            ],
+            [
+              159.188,
+              "knock"
+            ],
+            [
+              196.434,
+              "shake"
+            ],
+            [
+              264.793,
+              "knock"
+            ]
+          ],
+          "false_list": [
+            [
+              28.1,
+              "circle"
+            ],
+            [
+              98.0,
+              "shake"
+            ],
+            [
+              182.6,
+              "wave"
+            ],
+            [
+              196.4,
+              "knock"
+            ],
+            [
+              199.1,
+              "knock"
+            ],
+            [
+              239.3,
+              "shake"
+            ]
+          ]
+        },
+        "actions": {
+          "true": 38,
+          "taken": 32,
+          "correct": 28,
+          "missed": 10,
+          "false": 4,
+          "recall": 0.737,
+          "precision": 0.875,
+          "latency_avg_s": 0.701,
+          "per_action": {
+            "cancel": {
+              "true": 1,
+              "correct": 1,
+              "false": 0
+            },
+            "message": {
+              "true": 7,
+              "correct": 3,
+              "false": 0
+            },
+            "ring": {
+              "true": 4,
+              "correct": 4,
+              "false": 0
+            },
+            "urgent": {
+              "true": 6,
+              "correct": 4,
+              "false": 1
+            },
+            "visitor": {
+              "true": 20,
+              "correct": 16,
+              "false": 3
+            }
+          },
+          "missed_list": [
+            [
+              21.904,
+              "visitor"
+            ],
+            [
+              25.93,
+              "message"
+            ],
+            [
+              96.719,
+              "message"
+            ],
+            [
+              133.656,
+              "visitor"
+            ],
+            [
+              136.305,
+              "message"
+            ],
+            [
+              159.188,
+              "visitor"
+            ],
+            [
+              162.717,
+              "urgent"
+            ],
+            [
+              196.434,
+              "urgent"
+            ],
+            [
+              264.793,
+              "visitor"
+            ],
+            [
+              267.561,
+              "message"
+            ]
+          ],
+          "false_list": [
+            [
+              98.0,
+              "urgent"
+            ],
+            [
+              182.6,
+              "visitor"
+            ],
+            [
+              196.4,
+              "visitor"
+            ],
+            [
+              199.1,
+              "visitor"
+            ]
+          ]
+        },
+        "false_wakes_per_hour": 36.0
+      }
+    },
+    {
+      "settings": {
+        "gest_hop": 20
+      },
+      "action_f1": 0.8310929281122151,
+      "scores": {
+        "word": {
+          "true": 15,
+          "found": 14,
+          "correct": 13,
+          "missed": 2,
+          "false": 1,
+          "recall": 0.867,
+          "precision": 0.929,
+          "latency_avg_s": 0.523,
+          "missed_list": [
+            [
+              48.819,
+              "stop"
+            ],
+            [
+              86.507,
+              "stop"
+            ]
+          ],
+          "false_list": [
+            [
+              171.59,
+              "off"
+            ]
+          ]
+        },
+        "gesture": {
+          "true": 30,
+          "found": 29,
+          "correct": 24,
+          "missed": 6,
+          "false": 5,
+          "recall": 0.8,
+          "precision": 0.828,
+          "latency_avg_s": 0.945,
+          "missed_list": [
+            [
+              21.904,
+              "knock"
+            ],
+            [
+              122.496,
+              "knock"
+            ],
+            [
+              143.731,
+              "wave"
+            ],
+            [
+              159.188,
+              "knock"
+            ],
+            [
+              196.434,
+              "shake"
+            ],
+            [
+              264.793,
+              "knock"
+            ]
+          ],
+          "false_list": [
+            [
+              28.0,
+              "circle"
+            ],
+            [
+              144.4,
+              "shake"
+            ],
+            [
+              180.0,
+              "circle"
+            ],
+            [
+              239.2,
+              "shake"
+            ],
+            [
+              266.8,
+              "circle"
+            ]
+          ]
+        },
+        "actions": {
+          "true": 38,
+          "taken": 27,
+          "correct": 27,
+          "missed": 11,
+          "false": 0,
+          "recall": 0.711,
+          "precision": 1.0,
+          "latency_avg_s": 0.861,
+          "per_action": {
+            "cancel": {
+              "true": 1,
+              "correct": 1,
+              "false": 0
+            },
+            "message": {
+              "true": 7,
+              "correct": 5,
+              "false": 0
+            },
+            "ring": {
+              "true": 4,
+              "correct": 3,
+              "false": 0
+            },
+            "urgent": {
+              "true": 6,
+              "correct": 3,
+              "false": 0
+            },
+            "visitor": {
+              "true": 20,
+              "correct": 15,
+              "false": 0
+            }
+          },
+          "missed_list": [
+            [
+              21.904,
+              "visitor"
+            ],
+            [
+              25.93,
+              "message"
+            ],
+            [
+              122.496,
+              "visitor"
+            ],
+            [
+              126.226,
+              "ring"
+            ],
+            [
+              143.731,
+              "visitor"
+            ],
+            [
+              147.253,
+              "urgent"
+            ],
+            [
+              159.188,
+              "visitor"
+            ],
+            [
+              162.717,
+              "urgent"
+            ],
+            [
+              196.434,
+              "urgent"
+            ],
+            [
+              264.793,
+              "visitor"
+            ],
+            [
+              267.561,
+              "message"
+            ]
+          ],
+          "false_list": []
+        },
+        "false_wakes_per_hour": 0.0
+      }
+    },
+    {
+      "settings": {
+        "word_hop": 15
+      },
+      "action_f1": 0.8731897435897435,
+      "scores": {
+        "word": {
+          "true": 15,
+          "found": 13,
+          "correct": 12,
+          "missed": 3,
+          "false": 1,
+          "recall": 0.8,
+          "precision": 0.923,
+          "latency_avg_s": 0.661,
+          "missed_list": [
+            [
+              86.507,
+              "stop"
+            ],
+            [
+              126.226,
+              "go"
+            ],
+            [
+              183.015,
+              "go"
+            ]
+          ],
+          "false_list": [
+            [
+              171.69,
+              "off"
+            ]
+          ]
+        },
+        "gesture": {
+          "true": 30,
+          "found": 32,
+          "correct": 27,
+          "missed": 3,
+          "false": 5,
+          "recall": 0.9,
+          "precision": 0.844,
+          "latency_avg_s": 0.582,
+          "missed_list": [
+            [
+              21.904,
+              "knock"
+            ],
+            [
+              122.496,
+              "knock"
+            ],
+            [
+              159.188,
+              "knock"
+            ]
+          ],
+          "false_list": [
+            [
+              23.0,
+              "circle"
+            ],
+            [
+              27.8,
+              "circle"
+            ],
+            [
+              67.2,
+              "wave"
+            ],
+            [
+              182.4,
+              "wave"
+            ],
+            [
+              239.0,
+              "shake"
+            ]
+          ]
+        },
+        "actions": {
+          "true": 38,
+          "taken": 33,
+          "correct": 31,
+          "missed": 7,
+          "false": 2,
+          "recall": 0.816,
+          "precision": 0.939,
+          "latency_avg_s": 0.616,
+          "per_action": {
+            "cancel": {
+              "true": 1,
+              "correct": 1,
+              "false": 0
+            },
+            "message": {
+              "true": 7,
+              "correct": 6,
+              "false": 0
+            },
+            "ring": {
+              "true": 4,
+              "correct": 2,
+              "false": 0
+            },
+            "urgent": {
+              "true": 6,
+              "correct": 5,
+              "false": 0
+            },
+            "visitor": {
+              "true": 20,
+              "correct": 17,
+              "false": 2
+            }
+          },
+          "missed_list": [
+            [
+              21.904,
+              "visitor"
+            ],
+            [
+              25.93,
+              "message"
+            ],
+            [
+              122.496,
+              "visitor"
+            ],
+            [
+              126.226,
+              "ring"
+            ],
+            [
+              159.188,
+              "visitor"
+            ],
+            [
+              162.717,
+              "urgent"
+            ],
+            [
+              183.015,
+              "ring"
+            ]
+          ],
+          "false_list": [
+            [
+              67.2,
+              "visitor"
+            ],
+            [
+              182.4,
+              "visitor"
+            ]
+          ]
+        },
+        "false_wakes_per_hour": 24.0
+      }
+    },
+    {
+      "settings": {
+        "word_hop": 20
+      },
+      "action_f1": 0.8402885747938752,
+      "scores": {
+        "word": {
+          "true": 15,
+          "found": 8,
+          "correct": 7,
+          "missed": 8,
+          "false": 1,
+          "recall": 0.467,
+          "precision": 0.875,
+          "latency_avg_s": 0.75,
+          "missed_list": [
+            [
+              4.919,
+              "go"
+            ],
+            [
+              48.819,
+              "stop"
+            ],
+            [
+              68.592,
+              "stop"
+            ],
+            [
+              77.582,
+              "off"
+            ],
+            [
+              86.507,
+              "stop"
+            ],
+            [
+              105.257,
+              "stop"
+            ],
+            [
+              126.226,
+              "go"
+            ],
+            [
+              183.015,
+              "go"
+            ]
+          ],
+          "false_list": [
+            [
+              171.79,
+              "off"
+            ]
+          ]
+        },
+        "gesture": {
+          "true": 30,
+          "found": 32,
+          "correct": 27,
+          "missed": 3,
+          "false": 5,
+          "recall": 0.9,
+          "precision": 0.844,
+          "latency_avg_s": 0.582,
+          "missed_list": [
+            [
+              21.904,
+              "knock"
+            ],
+            [
+              122.496,
+              "knock"
+            ],
+            [
+              159.188,
+              "knock"
+            ]
+          ],
+          "false_list": [
+            [
+              23.0,
+              "circle"
+            ],
+            [
+              27.8,
+              "circle"
+            ],
+            [
+              67.2,
+              "wave"
+            ],
+            [
+              182.4,
+              "wave"
+            ],
+            [
+              239.0,
+              "shake"
+            ]
+          ]
+        },
+        "actions": {
+          "true": 38,
+          "taken": 31,
+          "correct": 29,
+          "missed": 9,
+          "false": 2,
+          "recall": 0.763,
+          "precision": 0.935,
+          "latency_avg_s": 0.635,
+          "per_action": {
+            "cancel": {
+              "true": 1,
+              "correct": 0,
+              "false": 0
+            },
+            "message": {
+              "true": 7,
+              "correct": 6,
+              "false": 0
+            },
+            "ring": {
+              "true": 4,
+              "correct": 1,
+              "false": 0
+            },
+            "urgent": {
+              "true": 6,
+              "correct": 5,
+              "false": 0
+            },
+            "visitor": {
+              "true": 20,
+              "correct": 17,
+              "false": 2
+            }
+          },
+          "missed_list": [
+            [
+              4.919,
+              "ring"
+            ],
+            [
+              21.904,
+              "visitor"
+            ],
+            [
+              25.93,
+              "message"
+            ],
+            [
+              68.592,
+              "cancel"
+            ],
+            [
+              122.496,
+              "visitor"
+            ],
+            [
+              126.226,
+              "ring"
+            ],
+            [
+              159.188,
+              "visitor"
+            ],
+            [
+              162.717,
+              "urgent"
+            ],
+            [
+              183.015,
+              "ring"
+            ]
+          ],
+          "false_list": [
+            [
+              67.2,
+              "visitor"
+            ],
+            [
+              182.4,
+              "visitor"
+            ]
+          ]
+        },
+        "false_wakes_per_hour": 24.0
+      }
+    },
+    {
+      "settings": {
+        "awake": 8
+      },
+      "action_f1": 0.8887515423443635,
+      "scores": {
+        "word": {
+          "true": 15,
+          "found": 14,
+          "correct": 13,
+          "missed": 2,
+          "false": 1,
+          "recall": 0.867,
+          "precision": 0.929,
+          "latency_avg_s": 0.523,
+          "missed_list": [
+            [
+              48.819,
+              "stop"
+            ],
+            [
+              86.507,
+              "stop"
+            ]
+          ],
+          "false_list": [
+            [
+              171.59,
+              "off"
+            ]
+          ]
+        },
+        "gesture": {
+          "true": 30,
+          "found": 32,
+          "correct": 27,
+          "missed": 3,
+          "false": 5,
+          "recall": 0.9,
+          "precision": 0.844,
+          "latency_avg_s": 0.582,
+          "missed_list": [
+            [
+              21.904,
+              "knock"
+            ],
+            [
+              122.496,
+              "knock"
+            ],
+            [
+              159.188,
+              "knock"
+            ]
+          ],
+          "false_list": [
+            [
+              23.0,
+              "circle"
+            ],
+            [
+              27.8,
+              "circle"
+            ],
+            [
+              67.2,
+              "wave"
+            ],
+            [
+              182.4,
+              "wave"
+            ],
+            [
+              239.0,
+              "shake"
+            ]
+          ]
+        },
+        "actions": {
+          "true": 38,
+          "taken": 34,
+          "correct": 32,
+          "missed": 6,
+          "false": 2,
+          "recall": 0.842,
+          "precision": 0.941,
+          "latency_avg_s": 0.596,
+          "per_action": {
+            "cancel": {
+              "true": 1,
+              "correct": 1,
+              "false": 0
+            },
+            "message": {
+              "true": 7,
+              "correct": 6,
+              "false": 0
+            },
+            "ring": {
+              "true": 4,
+              "correct": 3,
+              "false": 0
+            },
+            "urgent": {
+              "true": 6,
+              "correct": 5,
+              "false": 0
+            },
+            "visitor": {
+              "true": 20,
+              "correct": 17,
+              "false": 2
+            }
+          },
+          "missed_list": [
+            [
+              21.904,
+              "visitor"
+            ],
+            [
+              25.93,
+              "message"
+            ],
+            [
+              122.496,
+              "visitor"
+            ],
+            [
+              126.226,
+              "ring"
+            ],
+            [
+              159.188,
+              "visitor"
+            ],
+            [
+              162.717,
+              "urgent"
+            ]
+          ],
+          "false_list": [
+            [
+              67.2,
+              "visitor"
+            ],
+            [
+              182.4,
+              "visitor"
+            ]
+          ]
+        },
+        "false_wakes_per_hour": 24.0
+      }
+    }
+  ],
+  "scope": "Python twin on synthetic scenes; host timings are not ESP32 timings"
+}

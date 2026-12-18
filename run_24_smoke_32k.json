@@ -1,0 +1,130 @@
+{
+ "team": 24,
+ "day": 1,
+ "tag": "smoke_32k",
+ "note": "",
+ "source": "board",
+ "valid": false,
+ "problems": [
+  "sound samples: sent 80,000, the board got 79,680",
+  "laptop -> board: bad_crc = 1",
+  "laptop -> board: missing_frames = 1"
+ ],
+ "hub_problems": [],
+ "created": "2026-12-18T22:14:05",
+ "kit": "2026-12-02",
+ "scene": {
+  "file": "scene_24.npz",
+  "sha256_12": "3eee236d11bb"
+ },
+ "info": {
+  "word_model": "team24_qat8_word",
+  "word_type": "int8",
+  "word_bits": 8,
+  "word_bytes": 43416,
+  "word_place": "sram",
+  "word_kernel": "simd",
+  "gesture_model": "team24_qat8_gesture",
+  "gesture_type": "int8",
+  "gesture_bits": 8,
+  "gesture_bytes": 41048,
+  "gesture_place": "sram",
+  "gesture_kernel": "simd",
+  "espnn": "yes",
+  "cpu_mhz": 240,
+  "sram_free": 210748,
+  "sram_largest": 143348,
+  "psram_size": 8388608,
+  "psram_free": 8115748,
+  "word_hop": 10,
+  "word_thr": "0.800",
+  "word_need": 2,
+  "word_cool": "1.00",
+  "gest_hop": 10,
+  "gest_thr": "0.800",
+  "gest_need": 2,
+  "gest_cool": "2.00",
+  "awake": "6.00"
+ },
+ "settings": "SETTINGS word_hop=10 word_thr=0.800 word_need=2 word_cool=1.00 gest_hop=10 gest_thr=0.800 gest_need=2 gest_cool=2.00 awake=6.00",
+ "speed": 1.0,
+ "seconds": 5.0,
+ "events": [
+  {
+   "t": 2.2,
+   "kind": "gesture",
+   "label": "wave",
+   "conf": 1.0,
+   "model_us": 768,
+   "seq": 0,
+   "wall": 2.192
+  }
+ ],
+ "actions": [
+  {
+   "t": 2.2,
+   "action": "visitor",
+   "cause": "gesture:wave",
+   "seq": 0,
+   "wall": 2.192
+  }
+ ],
+ "hub_replies": [
+  {
+   "reply": "A possible visitor signal was detected at the door. Battery: about 194 days left.",
+   "reply_source": "template",
+   "days_left": 194.5,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": false,
+   "notified": true,
+   "timings_ms": {
+    "battery": 23.6,
+    "reply": 0.0,
+    "total": 23.7
+   },
+   "round_trip_ms": 26.0,
+   "from_board_ms": 25.7,
+   "t": 2.2,
+   "action": "visitor"
+  }
+ ],
+ "summary": {
+  "why": "end",
+  "audio_samples": 79680,
+  "imu_samples": 250,
+  "frames_ok": 500,
+  "bad_crc": 1,
+  "bad_len": 0,
+  "missing_frames": 1,
+  "feat_frames": 248,
+  "feat_avg_us": 1777,
+  "feat_max_us": 1959,
+  "feat_total_us": 440775,
+  "word_runs": 20,
+  "word_avg_us": 831,
+  "word_max_us": 895,
+  "word_total_us": 16628,
+  "gest_runs": 16,
+  "gest_avg_us": 765,
+  "gest_max_us": 768,
+  "gest_total_us": 12247,
+  "detect_total_us": 53,
+  "detect_max_us": 4,
+  "send_total_us": 65,
+  "busy_total_us": 1419946,
+  "events": 1,
+  "actions": 1,
+  "bytes_in": 169513,
+  "bytes_out": 47,
+  "wall_ms": 5000,
+  "summary_frame_bytes": 443,
+  "total_output_frame_bytes_including_summary": 490
+ },
+ "laptop": {
+  "bytes_sent": 169513,
+  "wall_s": 5.0,
+  "late_max_s": 0.0,
+  "frames_dropped_from_board": 0,
+  "resyncs": 0
+ }
+}

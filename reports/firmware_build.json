@@ -1,0 +1,53 @@
+{
+  "arduino_cli": "1.6.0",
+  "esp32_core": "3.2.1",
+  "fqbn": "esp32:esp32:esp32s3:USBMode=hwcdc,CDCOnBoot=cdc,PSRAM=opi,FlashSize=16M",
+  "sketch_bytes": 472354,
+  "app_limit_bytes": 1310720,
+  "global_ram_bytes": 42244,
+  "ram_remaining_bytes": 285436,
+  "binary_sha256": "aa1f4411dca1005ff967e1b5f5e19687ee1cc771e9bdacdbec3d867e9041eced",
+  "esp_nn_simd_linked": true,
+  "hardware_tested": true,
+  "hardware_validation": {
+    "board": "ESP32-S3-DevKitC-1 N16R8",
+    "port": "COM7 native USB CDC",
+    "flash_offset": "0x10000",
+    "write_hash_verified_by_esptool": true,
+    "valid_five_second_smokes": 4,
+    "valid_full_day_runs": 4,
+    "full_day_duration_seconds_each": 300,
+    "full_day_stream_seconds_total": 1200,
+    "full_day_audio_samples_each": 4800000,
+    "full_day_imu_samples_each": 15000,
+    "full_day_binary_input_bytes_each": 10170013,
+    "full_day_total_actions": 135,
+    "full_day_a1_hub_replies": 135,
+    "full_day_transport_errors": 0,
+    "run_files": [
+      "run_24_baseline.json",
+      "run_24_final.json",
+      "run_24_day2_baseline.json",
+      "run_24_day2_final.json"
+    ],
+    "run_sha256": {
+      "run_24_baseline.json": "AD892D724BF26090FF09EEC65B4D2417E49F87B63C9FC8F1DD8C798552BA3497",
+      "run_24_final.json": "44001D73F7C4AC81F14B9C73F6F4496F9B843E3F0B7A22EBBA724739FF2BA0B9",
+      "run_24_day2_baseline.json": "5578DB028A92CE586D277B5D00F82F45B975C53AFAD3F68BA4A5A8735554E293",
+      "run_24_day2_final.json": "77C3F167EB7A6D15011E1BCDCA628A482E907782E6D230DA3D4A7962E3211184"
+    },
+    "board_check": {
+      "file": "board_check.json",
+      "sha256": "2F4095D5F042D23A8164095DE9419D988748BF54DA0589F8196B737DBFC254D5",
+      "bench_rows": 18,
+      "placement_errors": 0,
+      "benchmark_errors": 0,
+      "word_selected": "sram/simd",
+      "word_warm_us": 822.1,
+      "gesture_selected": "sram/simd",
+      "gesture_warm_us": 740.4
+    },
+    "stream_errors": 0,
+    "hub_battery_source": "Assignment 1 API"
+  }
+}

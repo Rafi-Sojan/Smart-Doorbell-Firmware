@@ -1,0 +1,216 @@
+{
+  "scope": "Host timings and estimated firmware array sizes; board measurements are included only with --board-run",
+  "host_stages": {
+    "mfcc_one_frame": {
+      "median_us": 382.15,
+      "p95_us": 400.71999999999997,
+      "repetitions": 100
+    },
+    "word_inference": {
+      "median_us": 92.4,
+      "p95_us": 98.75,
+      "repetitions": 100
+    },
+    "gesture_inference": {
+      "median_us": 83.8,
+      "p95_us": 89.205,
+      "repetitions": 100
+    },
+    "detection_and_rules": {
+      "median_us": 1.3,
+      "p95_us": 1.5099999999999993,
+      "repetitions": 100
+    },
+    "battery_inference": {
+      "median_us": 28.8,
+      "p95_us": 34.51,
+      "repetitions": 100
+    },
+    "template_reply": {
+      "median_us": 0.9,
+      "p95_us": 1.0,
+      "repetitions": 100
+    }
+  },
+  "host_runs_per_second": {
+    "mfcc": 50.0,
+    "word": 5.0,
+    "gesture": 5.0,
+    "detection": 10.0
+  },
+  "host_cpu_share_percent": {
+    "mfcc": 1.91075,
+    "word": 0.0462,
+    "gesture": 0.0419,
+    "detection_and_rules_upper_bound": 0.0013
+  },
+  "memory": {
+    "word_weight_bias_flash_bytes": 43416,
+    "word_weight_bias_sram_request_bytes": 43512,
+    "gesture_weight_bias_flash_bytes": 41048,
+    "gesture_weight_bias_sram_request_bytes": 41144,
+    "battery_float32_parameter_bytes": 5124,
+    "mlp_static_scratch_bytes": 10240,
+    "audio_window_bytes": 1920,
+    "word_window_bytes": 2548,
+    "gesture_window_bytes": 2400,
+    "crc_table_bytes": 1024,
+    "feature_float_arrays_dynamic_bytes": 52452,
+    "compiled_static_global_ram_bytes": 42244,
+    "estimated_static_plus_feature_plus_sram_models_bytes": 179352,
+    "estimate_note": "Static globals come from the compiler; MFCC heap and model-copy values are source/NPZ estimates. Excludes task stacks, fragmentation and SDK runtime allocations."
+  },
+  "wire": {
+    "input_bytes_per_20ms_tick": 678,
+    "input_bytes_per_300s": 10170013,
+    "raw_audio_bytes_per_300s": 9600000,
+    "raw_six_axis_int16_motion_bytes_per_300s": 180000,
+    "raw_audio_and_motion_bytes_per_300s": 9780000,
+    "detection_frame_bytes": 27,
+    "action_frame_bytes": 20,
+    "twin_final_output_estimates": {
+      "day1_final": {
+        "detections": 45,
+        "actions": 33,
+        "event_action_frame_bytes": 1875,
+        "frames_per_second": 0.26,
+        "note": "Python-twin estimate; board ESP-NN counts and final summary frame are not included"
+      },
+      "day2_final": {
+        "detections": 47,
+        "actions": 32,
+        "event_action_frame_bytes": 1909,
+        "frames_per_second": 0.2633333333333333,
+        "note": "Python-twin estimate; board ESP-NN counts and final summary frame are not included"
+      }
+    },
+    "output_note": "Board output includes the final summary frame; twin counts exclude it. Host control text is also excluded."
+  },
+  "energy": {
+    "source": "https://documentation.espressif.com/esp32_s3_datasheet_en.pdf",
+    "voltage_v": 3.3,
+    "idle_ma": 32.9,
+    "active_ma": 51.2,
+    "assumptions": "240 MHz modem-sleep WAITI vs single-core 32-bit access; radio clock gated. Board peripherals and flash/PSRAM may change current.",
+    "formula": "E = 3.3 * (0.0329 * duration_s + (0.0512 - 0.0329) * busy_s) joules"
+  },
+  "board": {
+    "source_run": "run_24_day2_final.json",
+    "summary": {
+      "why": "end",
+      "audio_samples": 4800000,
+      "imu_samples": 15000,
+      "frames_ok": 30001,
+      "bad_crc": 0,
+      "bad_len": 0,
+      "missing_frames": 0,
+      "feat_frames": 14999,
+      "feat_avg_us": 1786,
+      "feat_max_us": 1960,
+      "feat_total_us": 26791667,
+      "word_runs": 1496,
+      "word_avg_us": 827,
+      "word_max_us": 894,
+      "word_total_us": 1237447,
+      "gest_runs": 1491,
+      "gest_avg_us": 762,
+      "gest_max_us": 775,
+      "gest_total_us": 1136338,
+      "detect_total_us": 4144,
+      "detect_max_us": 7,
+      "send_total_us": 3183,
+      "busy_total_us": 78140605,
+      "events": 47,
+      "actions": 32,
+      "bytes_in": 10170013,
+      "bytes_out": 1909,
+      "wall_ms": 300006,
+      "cdc_overflow_bytes": 0,
+      "bad0": "0:0:00000000:00000000",
+      "bad1": "0:0:00000000:00000000",
+      "bad2": "0:0:00000000:00000000",
+      "bad3": "0:0:00000000:00000000",
+      "summary_frame_bytes": 603,
+      "total_output_frame_bytes_including_summary": 2512
+    },
+    "stage_seconds": {
+      "features": 26.791667,
+      "word": 1.237447,
+      "gesture": 1.136338,
+      "detection": 0.004144,
+      "sending": 0.003183,
+      "framing_and_buffers": 48.96782599999999
+    },
+    "duration_s": 300.0,
+    "stage_counts": {
+      "features": 14999,
+      "word": 1496,
+      "gesture": 1491,
+      "detection": 2987,
+      "sending": 79,
+      "framing_and_buffers": 30001
+    },
+    "stage_avg_us": {
+      "features": 1786.2302153476899,
+      "word": 827.1704545454545,
+      "gesture": 762.131455399061,
+      "detection": 1.3873451623702713,
+      "sending": 40.29113924050633,
+      "framing_and_buffers": 1632.2064597846734,
+      "total_busy": 78140605.0
+    },
+    "stage_runs_per_second": {
+      "features": 49.99666666666667,
+      "word": 4.986666666666666,
+      "gesture": 4.97,
+      "detection": 9.956666666666667,
+      "sending": 0.2633333333333333,
+      "framing_and_buffers": 100.00333333333333,
+      "total_busy": 0.0033333333333333335
+    },
+    "cpu_share_percent": {
+      "features": 8.930555666666667,
+      "word": 0.4124823333333333,
+      "gesture": 0.37877933333333336,
+      "detection": 0.0013813333333333334,
+      "sending": 0.001061,
+      "framing_and_buffers": 16.322608666666664,
+      "total_busy": 26.046868333333332
+    },
+    "memory": {
+      "sram_free_after_startup": 204420,
+      "sram_largest_after_startup": 139252,
+      "psram_free_after_startup": 8115748,
+      "word_place": "sram",
+      "gesture_place": "sram",
+      "word_kernel": "simd",
+      "gesture_kernel": "simd"
+    },
+    "wire": {
+      "bytes_into_board": 10170013,
+      "event_action_frame_bytes": 1909,
+      "summary_frame_bytes": 603,
+      "total_bytes_out_including_summary": 2512,
+      "laptop_binary_bytes_sent": 10170013
+    },
+    "hub": {
+      "decisions": 32,
+      "replies": 32,
+      "decision_to_reply_avg_ms": 21.153125,
+      "decision_to_reply_p95_ms": 38.735,
+      "battery_avg_ms": 13.14375,
+      "template_avg_ms": 0.0,
+      "template_reply_host_median_us": 0.9
+    },
+    "incremental_energy_j": {
+      "features": 1.6179487701300002,
+      "word": 0.07472942433,
+      "gesture": 0.06862345182000001,
+      "detection": 0.00025025616000000004,
+      "sending": 0.00019222137000000003,
+      "framing_and_buffers": 2.9571670121399998
+    },
+    "idle_baseline_j": 32.571,
+    "energy_j": 37.28991113594999
+  }
+}

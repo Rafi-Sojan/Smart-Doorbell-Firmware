@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+scene_*.npz
+scene_*_truth.json
+build/
+tmp/
+TEAMS.csv
+Edge_AI_Course_Project_Brief.pdf
+reports/team24_project_report.pdf
